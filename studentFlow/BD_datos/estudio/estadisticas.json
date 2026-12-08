@@ -1,0 +1,25 @@
+{
+  "resumenGeneral": {
+    "minutosTotalesEnfoque": 100,
+    "horasTotalesEnfoque": 1.67,
+    "sesionesRegistradas": 3,
+    "ciclosCompletados": 4
+  },
+  "porMateria": [
+    {
+      "materiaId": 1,
+      "minutosEnfoque": 25,
+      "sesiones": 1
+    },
+    {
+      "materiaId": 2,
+      "minutosEnfoque": 25,
+      "sesiones": 1
+    },
+    {
+      "materiaId": 4,
+      "minutosEnfoque": 50,
+      "sesiones": 1
+    }
+  ]
+}

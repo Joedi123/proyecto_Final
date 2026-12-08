@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "usuarioId": 1,
+    "nombre": "Camilo Camacho",
+    "email": "camilo.camacho@studentflow.local",
+    "rol": "Lider",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "usuarioId": 1,
+    "nombre": "Laura Gomez",
+    "email": "laura.gomez@studentflow.local",
+    "rol": "Diseno UI",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "usuarioId": 1,
+    "nombre": "David Ruiz",
+    "email": "david.ruiz@studentflow.local",
+    "rol": "Apoyo desarrollo",
+    "activo": true
+  }
+]

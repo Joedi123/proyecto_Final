@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "tareaId": 1,
+    "mensaje": "La tarea de Estructuras de datos vence manana.",
+    "fechaHora": "2026-08-19 18:00:00",
+    "canal": "in_app",
+    "leido": false
+  },
+  {
+    "id": 2,
+    "tareaId": 4,
+    "mensaje": "Revisa el wireframe antes de la asesoria de Desarrollo Web.",
+    "fechaHora": "2026-08-21 09:00:00",
+    "canal": "in_app",
+    "leido": false
+  },
+  {
+    "id": 3,
+    "tareaId": 3,
+    "mensaje": "Laboratorio 4 entra en fase de urgencia alta.",
+    "fechaHora": "2026-08-23 08:00:00",
+    "canal": "in_app",
+    "leido": false
+  }
+]

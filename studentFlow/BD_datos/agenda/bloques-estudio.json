@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "materiaId": 4,
+    "tareaId": 4,
+    "titulo": "Bloque diseno dashboard",
+    "fecha": "2026-08-20",
+    "horaInicio": "15:00:00",
+    "horaFin": "17:00:00",
+    "descripcion": "Diseno del wireframe base de StudentFlow.",
+    "origen": "manual"
+  },
+  {
+    "id": 2,
+    "materiaId": 1,
+    "tareaId": 1,
+    "titulo": "Repaso estructuras de datos",
+    "fecha": "2026-08-21",
+    "horaInicio": "16:00:00",
+    "horaFin": "18:00:00",
+    "descripcion": "Practica con listas enlazadas y colas.",
+    "origen": "manual"
+  },
+  {
+    "id": 3,
+    "materiaId": 2,
+    "tareaId": 2,
+    "titulo": "Sesion de escritura del ensayo",
+    "fecha": "2026-08-22",
+    "horaInicio": "18:30:00",
+    "horaFin": "20:00:00",
+    "descripcion": "Borrador inicial y revision de fuentes.",
+    "origen": "ia"
+  }
+]

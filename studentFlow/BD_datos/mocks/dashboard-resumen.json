@@ -1,0 +1,34 @@
+{
+  "resumenGeneral": {
+    "tareasPendientes": 4,
+    "entregasEstaSemana": 5,
+    "horasEstudioEstimadas": 18,
+    "prioridadAlta": 3
+  },
+  "tarjetas": [
+    {
+      "id": "tareas-pendientes",
+      "titulo": "Tareas pendientes",
+      "valor": 4,
+      "icono": "checklist"
+    },
+    {
+      "id": "entregas-semana",
+      "titulo": "Entregas esta semana",
+      "valor": 5,
+      "icono": "calendar"
+    },
+    {
+      "id": "estudio-estimado",
+      "titulo": "Estudio estimado",
+      "valor": "18h",
+      "icono": "clock"
+    },
+    {
+      "id": "prioridad-alta",
+      "titulo": "Prioridad alta",
+      "valor": 3,
+      "icono": "flag"
+    }
+  ]
+}

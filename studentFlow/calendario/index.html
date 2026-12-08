@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudentFlow | Calendario</title>
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-active="calendario" data-search="Buscar eventos, tareas o materias..." data-tip="Visualiza tus clases, entregas y actividades organizadas por fecha para no perder nada importante." data-tip-title="🗓 Calendario">
+      <section class="content-area" aria-label="Módulo de calendario">
+        <div class="cal-layout">
+          <div class="page">
+            <div class="page-header"><div><h1>Calendario</h1><p>Consulta tus clases, tareas, entregas y actividades organizadas por fecha.</p></div></div>
+
+            <div class="cal-toolbar">
+              <button type="button" class="secondary-button" id="btn-hoy">Hoy</button>
+              <button type="button" class="secondary-button" id="btn-prev" aria-label="Anterior">‹</button>
+              <button type="button" class="secondary-button" id="btn-next" aria-label="Siguiente">›</button>
+              <h2 id="cal-title">—</h2>
+              <div class="segmented" role="group" aria-label="Vista" id="cal-views"><button type="button" data-view="month" class="is-active">Mes</button><button type="button" data-view="week">Semana</button><button type="button" data-view="day">Día</button></div>
+              <button type="button" class="secondary-button" id="btn-filtrar" aria-expanded="false">⛉ Filtrar</button>
+              <button type="button" class="primary-button" id="btn-nuevo">＋ Nuevo evento</button>
+            </div>
+
+            <div class="filter-panel is-hidden" id="filter-panel">
+              <div class="filter-types" id="filtro-tipos"></div>
+              <label class="field"><span>Materia</span><select id="filtro-materia"><option value="">Todas</option></select></label>
+              <button type="button" class="secondary-button" id="btn-limpiar-filtros">Quitar filtros</button>
+            </div>
+
+            <div id="cal-view" aria-live="polite"></div>
+
+            <div class="legend cal-legend" id="cal-legend"><span data-t="clase"><i class="dot-t"></i>Clases</span><span data-t="entrega"><i class="dot-t"></i>Entregas</span><span data-t="evento"><i class="dot-t"></i>Eventos</span><span data-t="examen"><i class="dot-t"></i>Exámenes</span><span data-t="estudio"><i class="dot-t"></i>Estudio</span><span data-t="recordatorio"><i class="dot-t"></i>Recordatorios</span></div>
+          </div>
+
+          <aside class="cal-side" aria-label="Panel lateral del calendario">
+            <section class="card">
+              <div class="card-title"><h2>Mini calendario</h2></div>
+              <div class="mini-nav"><button type="button" class="icon-button" id="mini-prev" aria-label="Mes anterior">‹</button><span id="mini-title">—</span><button type="button" class="icon-button" id="mini-next" aria-label="Mes siguiente">›</button></div>
+              <div class="mini" id="mini-calendar"></div>
+            </section>
+
+            <section class="card">
+              <div class="card-title"><h2>Agenda del día</h2><span class="chip chip--purple agenda-date" id="agenda-fecha">—</span></div>
+              <ul class="agenda" id="agenda-dia"></ul>
+              <p class="muted agenda-empty is-hidden" id="agenda-empty">No hay actividades para este día.</p>
+            </section>
+
+            <section class="card">
+              <div class="card-title"><h2>Leyenda rápida</h2></div>
+              <p class="quick-tip"><span>🗓</span>Clic en un evento para ver detalles.</p>
+              <p class="quick-tip"><span>＋</span>Doble clic en un día para crear un evento.</p>
+            </section>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="modal" id="dlg-detalle">
+      <div class="modal-body" id="detalle-body"></div>
+      <div class="modal-actions" id="detalle-actions"></div>
+    </dialog>
+
+    <dialog class="modal" id="dlg-form">
+      <form id="evento-form" novalidate method="dialog">
+        <h2 id="form-title">Nuevo evento</h2>
+        <input type="hidden" id="ev-id" />
+        <div class="modal-grid">
+          <label class="field full"><span>Título *</span><input id="ev-titulo" type="text" placeholder="Ej: Reunión de grupo" /><small class="field-error" data-error-for="titulo"></small></label>
+          <label class="field"><span>Tipo</span>
+            <select id="ev-tipo"><option value="clase">Clase</option><option value="reunion">Reunión / evento</option><option value="examen">Examen</option><option value="estudio">Bloque de estudio</option></select></label>
+          <label class="field"><span>Materia</span><select id="ev-materia"><option value="">Sin materia</option></select></label>
+          <label class="field"><span>Fecha *</span><input id="ev-fecha" type="date" /><small class="field-error" data-error-for="fecha"></small></label>
+          <label class="field"><span>Hora inicio *</span><input id="ev-inicio" type="time" /><small class="field-error" data-error-for="inicio"></small></label>
+          <label class="field"><span>Hora fin *</span><input id="ev-fin" type="time" /><small class="field-error" data-error-for="fin"></small></label>
+          <label class="field full"><span>Descripción</span><input id="ev-desc" type="text" placeholder="Salón, tema, notas..." /></label>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="secondary-button" id="ev-cancelar">Cancelar</button>
+          <button type="submit" class="primary-button" id="ev-guardar">Guardar</button>
+        </div>
+      </form>
+    </dialog>
+    <script src="../shared/shell.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudentFlow | Pronóstico</title>
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-active="pronostico" data-tip="Consulta el clima para planificar tu día y tus desplazamientos a clases." data-tip-title="⛅ Pronóstico">
+      <section class="content-area" aria-label="Pronóstico del tiempo">
+        <div class="page">
+          <div class="page-header">
+            <div><h1>Pronóstico del tiempo</h1>
+              <p class="loc"><span class="loc-pin">📍</span><b id="ciudad">Bogotá, Colombia</b><button type="button" class="icon-button" aria-label="Usar mi ubicación">◎</button></p></div>
+            <p class="updated">Actualizado: <span id="actualizado">18 may 2025 - 08:30 a. m.</span> <button type="button" class="icon-button" aria-label="Actualizar">↻</button></p>
+          </div>
+
+          <div class="wx-layout">
+            <div class="wx-main">
+              <section class="card now" id="clima-actual">
+                <div class="now-main"><span class="wx-big">⛅</span><div><strong>18<sup>°C</sup></strong><p>Parcialmente nublado</p><small class="muted">Sensación térmica 17°C</small></div></div>
+                <div class="now-stat"><span class="ns-ico">🌡</span><div><span>Máx. <b class="hot">22°C</b></span><span>Mín. <b class="cold">12°C</b></span></div></div>
+                <div class="now-stat"><span class="ns-ico">💧</span><div><span>Humedad</span><b>65%</b></div></div>
+                <div class="now-stat"><span class="ns-ico">🌬</span><div><span>Viento</span><b>12 km/h NE</b></div></div>
+                <div class="now-stat"><span class="ns-ico">⏲</span><div><span>Presión</span><b>1018 hPa</b></div></div>
+              </section>
+
+              <section class="card" aria-label="Pronóstico por hora">
+                <div class="card-title"><h2>Pronóstico por hora</h2></div>
+                <div class="hours" id="pronostico-horas">
+                  <div class="hour"><b>09:00</b><span>⛅</span><strong>18°C</strong><small>💧 0%</small></div>
+                  <div class="hour"><b>10:00</b><span>⛅</span><strong>19°C</strong><small>💧 0%</small></div>
+                  <div class="hour"><b>11:00</b><span>☀️</span><strong>21°C</strong><small>💧 0%</small></div>
+                  <div class="hour"><b>12:00</b><span>☀️</span><strong>22°C</strong><small>💧 0%</small></div>
+                  <div class="hour"><b>13:00</b><span>🌤</span><strong>22°C</strong><small>💧 10%</small></div>
+                  <div class="hour"><b>14:00</b><span>☁️</span><strong>20°C</strong><small>💧 20%</small></div>
+                  <div class="hour"><b>15:00</b><span>🌧</span><strong>18°C</strong><small>💧 40%</small></div>
+                  <div class="hour"><b>16:00</b><span>🌧</span><strong>17°C</strong><small>💧 40%</small></div>
+                </div>
+              </section>
+
+              <section class="card" aria-label="Pronóstico de 7 días">
+                <div class="card-title"><h2>Pronóstico para los próximos 7 días</h2></div>
+                <div class="days" id="pronostico-dias">
+                  <div class="day"><b>Domingo, 18 may</b><span>🌤</span><span>Parcialmente nublado</span><span><i class="hot">22°C</i> / <i class="cold">12°C</i></span><span>💧 0%</span><span>🌬 12 km/h NE</span><em class="chip chip--green">Bueno ☺</em></div>
+                  <div class="day"><b>Lunes, 19 may</b><span>☀️</span><span>Soleado</span><span><i class="hot">23°C</i> / <i class="cold">13°C</i></span><span>💧 0%</span><span>🌬 10 km/h E</span><em class="chip chip--green">Bueno ☺</em></div>
+                  <div class="day"><b>Martes, 20 may</b><span>☁️</span><span>Nublado</span><span><i class="hot">20°C</i> / <i class="cold">14°C</i></span><span>💧 20%</span><span>🌬 14 km/h NE</span><em class="chip chip--orange">Regular ☹</em></div>
+                  <div class="day"><b>Miércoles, 21 may</b><span>🌧</span><span>Lluvias ligeras</span><span><i class="hot">18°C</i> / <i class="cold">13°C</i></span><span>💧 60%</span><span>🌬 16 km/h NE</span><em class="chip chip--red">Malo ☹</em></div>
+                  <div class="day"><b>Jueves, 22 may</b><span>🌤</span><span>Parcialmente nublado</span><span><i class="hot">21°C</i> / <i class="cold">12°C</i></span><span>💧 10%</span><span>🌬 13 km/h E</span><em class="chip chip--green">Bueno ☺</em></div>
+                  <div class="day"><b>Viernes, 23 may</b><span>☀️</span><span>Soleado</span><span><i class="hot">24°C</i> / <i class="cold">13°C</i></span><span>💧 0%</span><span>🌬 9 km/h E</span><em class="chip chip--green">Bueno ☺</em></div>
+                  <div class="day"><b>Sábado, 24 may</b><span>☁️</span><span>Nublado</span><span><i class="hot">21°C</i> / <i class="cold">14°C</i></span><span>💧 20%</span><span>🌬 11 km/h NE</span><em class="chip chip--orange">Regular ☹</em></div>
+                </div>
+              </section>
+            </div>
+
+            <aside class="wx-side">
+              <section class="card side-blue"><div class="card-title"><span>☂️</span><h2>Alertas meteorológicas</h2></div>
+                <p class="alert-line">ⓘ No hay alertas para Bogotá en este momento.</p><a class="link" href="#">Official alerts ↗</a></section>
+              <section class="card side-green"><div class="card-title"><span>☀️</span><h2>Índice UV</h2></div>
+                <div class="uv"><strong>3</strong><span>Moderado</span></div>
+                <div class="uv-bar"><i style="left:22%"></i></div>
+                <p><b>Protección sugerida:</b><br />Usa bloqueador solar, gafas y gorra.</p></section>
+              <section class="card side-yellow"><div class="card-title"><span>💡</span><h2>Consejo para tu día</h2></div>
+                <p>Hoy es un buen día para actividades al aire libre en la mañana.</p><p>Lleva un paraguas por si se presenta lluvia en la tarde.</p></section>
+            </aside>
+          </div>
+          <p class="note-foot">Fuente de datos: OpenWeatherMap &nbsp;•&nbsp; Las condiciones pueden cambiar.</p>
+        </div>
+      </section>
+    </main>
+    <script src="../shared/shell.js"></script>
+  </body>
+</html>

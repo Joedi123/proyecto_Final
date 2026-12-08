@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "materiaId": 1,
+    "titulo": "Tarea 2 - Estructuras de datos",
+    "descripcion": "Resolver ejercicios de listas, pilas y colas.",
+    "fechaEntrega": "2026-08-20",
+    "horaEntrega": "23:00:00",
+    "prioridad": "alta",
+    "estado": "en_progreso",
+    "cargaEstimadaMinutos": 180,
+    "porcentajeAvance": 55
+  },
+  {
+    "id": 2,
+    "materiaId": 2,
+    "titulo": "Ensayo: Inteligencia Artificial",
+    "descripcion": "Redactar ensayo corto sobre sesgos en sistemas de IA.",
+    "fechaEntrega": "2026-08-22",
+    "horaEntrega": "18:00:00",
+    "prioridad": "media",
+    "estado": "pendiente",
+    "cargaEstimadaMinutos": 240,
+    "porcentajeAvance": 10
+  },
+  {
+    "id": 3,
+    "materiaId": 3,
+    "titulo": "Laboratorio 4 - Normalizacion",
+    "descripcion": "Aplicar 1FN, 2FN y 3FN al caso propuesto.",
+    "fechaEntrega": "2026-08-25",
+    "horaEntrega": "20:00:00",
+    "prioridad": "alta",
+    "estado": "pendiente",
+    "cargaEstimadaMinutos": 150,
+    "porcentajeAvance": 0
+  },
+  {
+    "id": 4,
+    "materiaId": 4,
+    "titulo": "Proyecto final - Entrega 1",
+    "descripcion": "Presentar wireframe y layout inicial del dashboard.",
+    "fechaEntrega": "2026-08-28",
+    "horaEntrega": "17:00:00",
+    "prioridad": "alta",
+    "estado": "en_progreso",
+    "cargaEstimadaMinutos": 360,
+    "porcentajeAvance": 35
+  },
+  {
+    "id": 5,
+    "materiaId": 1,
+    "titulo": "Leer capitulo 5",
+    "descripcion": "Lectura base sobre arboles binarios.",
+    "fechaEntrega": "2026-08-19",
+    "horaEntrega": "21:00:00",
+    "prioridad": "baja",
+    "estado": "entregada",
+    "cargaEstimadaMinutos": 60,
+    "porcentajeAvance": 100
+  },
+  {
+    "id": 6,
+    "materiaId": 5,
+    "titulo": "Taller de logica proposicional",
+    "descripcion": "Resolver equivalencias y tablas de verdad.",
+    "fechaEntrega": "2026-08-26",
+    "horaEntrega": "19:00:00",
+    "prioridad": "media",
+    "estado": "pendiente",
+    "cargaEstimadaMinutos": 120,
+    "porcentajeAvance": 0
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "tareaId": 4,
+    "integranteId": 1,
+    "esPrincipal": true
+  },
+  {
+    "id": 2,
+    "tareaId": 4,
+    "integranteId": 2,
+    "esPrincipal": false
+  },
+  {
+    "id": 3,
+    "tareaId": 3,
+    "integranteId": 3,
+    "esPrincipal": true
+  }
+]

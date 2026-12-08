@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "tareaId": 4,
+    "titulo": "Definir layout general del dashboard",
+    "estado": "hecha",
+    "orden": 1
+  },
+  {
+    "id": 2,
+    "tareaId": 4,
+    "titulo": "Preparar barra lateral y encabezado",
+    "estado": "hecha",
+    "orden": 2
+  },
+  {
+    "id": 3,
+    "tareaId": 4,
+    "titulo": "Maquetar area de proximas entregas",
+    "estado": "pendiente",
+    "orden": 3
+  },
+  {
+    "id": 4,
+    "tareaId": 1,
+    "titulo": "Implementar ejemplos en JavaScript",
+    "estado": "hecha",
+    "orden": 1
+  },
+  {
+    "id": 5,
+    "tareaId": 1,
+    "titulo": "Documentar complejidad temporal",
+    "estado": "pendiente",
+    "orden": 2
+  }
+]

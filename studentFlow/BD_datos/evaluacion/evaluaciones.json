@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "materiaId": 1,
+    "nombre": "Quiz 1",
+    "porcentaje": 15,
+    "nota": 4.2,
+    "fecha": "2026-08-12",
+    "observaciones": "Buen resultado inicial."
+  },
+  {
+    "id": 2,
+    "materiaId": 2,
+    "nombre": "Ensayo corto",
+    "porcentaje": 20,
+    "nota": null,
+    "fecha": "2026-08-22",
+    "observaciones": "Pendiente de entrega."
+  },
+  {
+    "id": 3,
+    "materiaId": 3,
+    "nombre": "Parcial 1",
+    "porcentaje": 30,
+    "nota": 3.8,
+    "fecha": "2026-08-15",
+    "observaciones": "Debe reforzar normalizacion."
+  }
+]

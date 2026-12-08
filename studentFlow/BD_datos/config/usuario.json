@@ -1,0 +1,17 @@
+{
+  "id": 1,
+  "nombre": "Camilo Camacho",
+  "email": "camilo.camacho@studentflow.local",
+  "zonaHoraria": "America/Bogota",
+  "idioma": "es-CO",
+  "configuracion": {
+    "id": 1,
+    "diasPanico": 3,
+    "minutosPorHoraEstudio": 50,
+    "temaIa": "Planificacion academica semanal",
+    "duracionPomodoro": 25,
+    "descansoCorto": 5,
+    "descansoLargo": 15,
+    "ciclosParaDescansoLargo": 4
+  }
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudentFlow | Estadísticas</title>
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-active="estadisticas" data-tip="Estas estadísticas te ayudan a conocer tu progreso y a tomar mejores decisiones sobre tu tiempo." data-tip-title="📈 Información clave">
+      <section class="content-area" aria-label="Módulo de estadísticas">
+        <div class="page">
+          <div class="page-header">
+            <div><h1>Estadísticas</h1><p>Analiza tu rendimiento académico y tu tiempo de estudio.</p></div>
+            <button type="button" class="secondary-button">🗓 12 - 18 de mayo, 2025 ▾</button>
+          </div>
+
+          <section class="kpis" id="kpis">
+            <article class="kpi"><span class="kpi-icon c-purple">📋</span><div><span>Tareas totales</span><strong>48</strong><small class="up">+8 vs semana anterior</small></div></article>
+            <article class="kpi"><span class="kpi-icon c-green">✓</span><div><span>Completadas</span><strong>28</strong><small>58% del total</small></div></article>
+            <article class="kpi"><span class="kpi-icon c-orange">🕒</span><div><span>Tiempo de estudio</span><strong>14h 35m</strong><small class="up">+2h 10m vs semana anterior</small></div></article>
+            <article class="kpi"><span class="kpi-icon c-blue">🗓</span><div><span>Próximas entregas</span><strong>7</strong><small>En los próximos 7 días</small></div></article>
+            <article class="kpi"><span class="kpi-icon c-pink">🚩</span><div><span>Tareas urgentes</span><strong>5</strong><small>Requieren atención</small></div></article>
+          </section>
+
+          <div class="stats-grid">
+            <article class="card g-prio">
+              <div class="card-title"><h2>Distribución de tareas por prioridad</h2></div>
+              <div class="donut-box">
+                <div class="donut" style="background:conic-gradient(var(--red) 0 21%,var(--orange) 21% 63%,var(--green) 63% 100%)"><div><strong>48</strong><small>Tareas</small></div></div>
+                <ul class="legend legend--col"><li><i class="dot c-red"></i>Alta<b>10 (21%)</b></li><li><i class="dot c-orange"></i>Media<b>20 (42%)</b></li><li><i class="dot c-green"></i>Baja<b>18 (37%)</b></li></ul>
+              </div>
+            </article>
+
+            <article class="card g-bars">
+              <div class="card-title"><h2>Tareas completadas por día <small class="muted">(últimos 7 días)</small></h2></div>
+              <div class="bars">
+                <ul class="bars-y"><li>6</li><li>4</li><li>2</li><li>0</li></ul>
+                <div class="bars-plot" id="chart-completadas">
+                  <div class="bar"><b>3</b><i style="height:50%"></i><span>Lun<small>12/05</small></span></div>
+                  <div class="bar"><b>4</b><i style="height:67%"></i><span>Mar<small>13/05</small></span></div>
+                  <div class="bar"><b>5</b><i style="height:83%"></i><span>Mié<small>14/05</small></span></div>
+                  <div class="bar"><b>6</b><i style="height:100%"></i><span>Jue<small>15/05</small></span></div>
+                  <div class="bar"><b>3</b><i style="height:50%"></i><span>Vie<small>16/05</small></span></div>
+                  <div class="bar"><b>4</b><i style="height:67%"></i><span>Sáb<small>17/05</small></span></div>
+                  <div class="bar"><b>3</b><i style="height:50%"></i><span>Dom<small>18/05</small></span></div>
+                </div>
+              </div>
+            </article>
+
+            <div class="stats-side">
+              <article class="card">
+                <div class="card-title"><h2>Tareas por estado</h2></div>
+                <div class="donut-box">
+                  <div class="donut" style="background:conic-gradient(var(--gray) 0 42%,var(--blue) 42% 67%,var(--green) 67% 100%)"><div><strong>48</strong><small>Tareas</small></div></div>
+                  <ul class="legend legend--col"><li><i class="dot c-gray"></i>Pendientes<b>20 (42%)</b></li><li><i class="dot c-blue"></i>En progreso<b>12 (25%)</b></li><li><i class="dot c-green"></i>Completadas<b>16 (33%)</b></li></ul>
+                </div>
+              </article>
+
+              <article class="card streak">
+                <h2>Racha de estudio 🔥</h2>
+                <div class="streak-row"><div><strong>6 días</strong><small>¡Sigue así!</small></div>
+                  <div class="streak-days"><span>L<i class="on">✓</i></span><span>M<i class="on">✓</i></span><span>M<i class="on">✓</i></span><span>J<i class="on">✓</i></span><span>V<i class="on">✓</i></span><span>S<i class="on">✓</i></span><span>D<i></i></span></div></div>
+                <small class="muted">Tu mejor racha: 12 días (abril 2025)</small>
+              </article>
+
+              <article class="card">
+                <div class="card-title"><h2>Tiempo de estudio por materia <small class="muted">(esta semana)</small></h2></div>
+                <ul class="subj-bars" id="tiempo-materias">
+                  <li><i class="dot c-purple"></i>Programación Web<span><u class="c-purple" style="width:100%"></u></span><b>4h 20m</b></li>
+                  <li><i class="dot c-blue"></i>Bases de Datos<span><u class="c-blue" style="width:73%"></u></span><b>3h 10m</b></li>
+                  <li><i class="dot c-green"></i>Inteligencia Artificial<span><u class="c-green" style="width:63%"></u></span><b>2h 45m</b></li>
+                  <li><i class="dot c-orange"></i>Diseño Web<span><u class="c-orange" style="width:46%"></u></span><b>2h 00m</b></li>
+                  <li><i class="dot c-pink"></i>Matemáticas Discretas<span><u class="c-pink" style="width:31%"></u></span><b>1h 20m</b></li>
+                </ul>
+                <a class="link all-link" href="#">Ver reporte detallado →</a>
+              </article>
+            </div>
+
+            <article class="card g-line">
+              <div class="card-title"><h2>Horas de estudio por día <small class="muted">(últimos 7 días)</small></h2></div>
+              <svg class="line-chart" id="chart-horas" viewBox="0 0 640 232" role="img" aria-label="Horas de estudio por día">
+                <g class="grid-lines"><line x1="40" x2="630" y1="10" y2="10"/><line x1="40" x2="630" y1="55" y2="55"/><line x1="40" x2="630" y1="100" y2="100"/><line x1="40" x2="630" y1="145" y2="145"/><line x1="40" x2="630" y1="190" y2="190"/></g>
+                <g class="axis"><text x="30" y="14" text-anchor="end">4h</text><text x="30" y="59" text-anchor="end">3h</text><text x="30" y="104" text-anchor="end">2h</text><text x="30" y="149" text-anchor="end">1h</text><text x="30" y="194" text-anchor="end">0h</text></g>
+                <polygon class="area" points="50,190 50,130 140,111 230,92 320,51 410,100 500,77 590,66 590,190"/>
+                <polyline class="line" points="50,130 140,111 230,92 320,51 410,100 500,77 590,66"/>
+                <g class="pts"><circle cx="50" cy="130" r="4"/><circle cx="140" cy="111" r="4"/><circle cx="230" cy="92" r="4"/><circle cx="320" cy="51" r="4"/><circle cx="410" cy="100" r="4"/><circle cx="500" cy="77" r="4"/><circle cx="590" cy="66" r="4"/></g>
+                <g class="vals"><text x="50" y="120">1h 20m</text><text x="140" y="101">1h 45m</text><text x="230" y="82">2h 10m</text><text x="320" y="41">3h 05m</text><text x="410" y="90">2h 00m</text><text x="500" y="67">2h 30m</text><text x="590" y="56">2h 45m</text></g>
+                <g class="axis"><text x="50" y="208">Lun</text><text x="140" y="208">Mar</text><text x="230" y="208">Mié</text><text x="320" y="208">Jue</text><text x="410" y="208">Vie</text><text x="500" y="208">Sáb</text><text x="590" y="208">Dom</text>
+                  <text x="50" y="223">12/05</text><text x="140" y="223">13/05</text><text x="230" y="223">14/05</text><text x="320" y="223">15/05</text><text x="410" y="223">16/05</text><text x="500" y="223">17/05</text><text x="590" y="223">18/05</text></g>
+              </svg>
+              <p class="tip-line">💡 <b>Consejo:</b> Intenta mantener más de 2 horas diarias de estudio para lograr tus metas.</p>
+            </article>
+          </div>
+          <p class="note-foot">ⓘ Los datos se calculan con la información registrada en StudentFlow.</p>
+        </div>
+      </section>
+    </main>
+    <script src="../shared/shell.js"></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "materiaId": 1,
+    "titulo": "Clase de Algoritmos",
+    "descripcion": "Sesion presencial sobre arboles y recorridos.",
+    "fecha": "2026-08-20",
+    "horaInicio": "08:00:00",
+    "horaFin": "10:00:00",
+    "tipo": "clase"
+  },
+  {
+    "id": 2,
+    "materiaId": 2,
+    "titulo": "Clase de IA",
+    "descripcion": "Tema: agentes racionales y representacion del conocimiento.",
+    "fecha": "2026-08-22",
+    "horaInicio": "10:00:00",
+    "horaFin": "12:00:00",
+    "tipo": "clase"
+  },
+  {
+    "id": 3,
+    "materiaId": 3,
+    "titulo": "Clase de Bases de Datos",
+    "descripcion": "Tema: dependencias funcionales.",
+    "fecha": "2026-08-24",
+    "horaInicio": "11:00:00",
+    "horaFin": "13:00:00",
+    "tipo": "clase"
+  },
+  {
+    "id": 4,
+    "materiaId": 4,
+    "titulo": "Asesoria de Desarrollo Web",
+    "descripcion": "Revision del avance del wireframe.",
+    "fecha": "2026-08-21",
+    "horaInicio": "14:00:00",
+    "horaFin": "15:00:00",
+    "tipo": "reunion"
+  },
+  {
+    "id": 5,
+    "materiaId": 5,
+    "titulo": "Quiz de Matematicas Discretas",
+    "descripcion": "Evaluacion corta de logica proposicional.",
+    "fecha": "2026-08-27",
+    "horaInicio": "09:00:00",
+    "horaFin": "10:00:00",
+    "tipo": "examen"
+  }
+]

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudentFlow | Pomodoro</title>
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-active="pomodoro" data-tip="Usa Pomodoro para mantener la concentración y registrar tu tiempo de estudio." data-tip-title="💡 Consejo">
+      <section class="content-area" aria-label="Módulo de Pomodoro">
+        <div class="page">
+          <div class="page-header"><div><h1>Pomodoro</h1><p>Enfócate en una tarea y registra tu tiempo de estudio.</p></div></div>
+
+          <div class="pomo-grid">
+            <section class="card timer-card" aria-label="Temporizador">
+              <div class="tabs" role="tablist"><button type="button" class="tab is-active" role="tab" data-mode="enfoque">Pomodoro</button><button type="button" class="tab" role="tab" data-mode="corto">Descanso corto</button><button type="button" class="tab" role="tab" data-mode="largo">Descanso largo</button></div>
+              <div class="ring" id="timer-ring" style="--p:100%"><div class="ring-inner"><span class="ring-mode" id="timer-mode">Enfoque</span><strong id="timer-display">25:00</strong><small id="timer-cycles">1 de 4 ciclos</small></div></div>
+              <p class="timer-msg" id="timer-msg" role="status" aria-live="polite"></p>
+              <div class="timer-actions">
+                <button type="button" class="primary-button" id="btn-start">▶ Iniciar</button>
+                <button type="button" class="secondary-button" id="btn-pause">❚❚ Pausar</button>
+                <button type="button" class="secondary-button" id="btn-reset">↻ Reiniciar</button>
+              </div>
+              <label class="sound-row">♪ Sonido <span class="switch"><input type="checkbox" id="sound-toggle" checked /><span></span></span></label>
+            </section>
+
+            <section class="card" aria-label="Configuración">
+              <div class="card-title"><span class="card-icon">⚙</span><h2>Configuración</h2></div>
+              <div class="cfg-list">
+                <label class="cfg"><span>Duración enfoque</span><input class="input" type="number" id="cfg-enfoque" value="25" min="1" /><em>min</em></label>
+                <label class="cfg"><span>Descanso corto</span><input class="input" type="number" id="cfg-corto" value="5" min="1" /><em>min</em></label>
+                <label class="cfg"><span>Descanso largo</span><input class="input" type="number" id="cfg-largo" value="15" min="1" /><em>min</em></label>
+                <label class="cfg"><span>Ciclos antes de descanso largo</span><input class="input" type="number" id="cfg-ciclos" value="4" min="1" /><em></em></label>
+              </div>
+              <div class="cfg-task">
+                <label class="field"><span>Tarea actual (opcional)</span>
+                  <select id="pomo-tarea"><option value="">Sin tarea (enfoque libre)</option></select></label>
+                <span class="chip chip--gray is-hidden" id="tarea-chip"></span>
+                <small class="muted">Selecciona una de tus tareas pendientes para registrar el tiempo.</small>
+              </div>
+            </section>
+
+            <section class="card summary-card" aria-label="Resumen de hoy">
+              <div class="card-title"><span class="card-icon">📊</span><h2>Resumen de hoy</h2></div>
+              <div class="sum-item"><span>Tiempo enfocado</span><strong id="sum-focus">0m</strong></div>
+              <div class="sum-item"><span>Ciclos completados</span><strong id="sum-cycles">0 / 0</strong></div>
+              <div class="sum-item"><span>Descansos largos</span><strong id="sum-long">0</strong></div>
+              <div class="donut" id="sum-donut" style="background:conic-gradient(var(--green) 0 0%,#e5e7eb 0)"><div><strong id="sum-pct">0%</strong></div></div>
+              <small class="muted" id="sum-goal">Meta diaria: 2h</small>
+            </section>
+          </div>
+
+          <section class="card sessions" aria-label="Sesiones recientes">
+            <div class="card-title"><h2>Sesiones recientes</h2></div>
+            <div class="ses-head"><span>Fecha</span><span>Tarea / Materia</span><span>Tipo</span><span>Duración</span><span>Ciclos</span><span></span></div>
+            <div id="sesiones-list"></div>
+            <p class="muted ses-empty is-hidden" id="ses-empty">Aún no hay sesiones registradas. Inicia un Pomodoro para empezar.</p>
+            <a class="link all-link" href="#" id="ses-toggle">Ver historial completo ›</a>
+          </section>
+        </div>
+      </section>
+    </main>
+    <script src="../shared/shell.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

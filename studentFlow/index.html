@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudentFlow | Dashboard</title>
+    <link rel="stylesheet" href="./shared/base.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-active="dashboard" data-search="Buscar tareas, materias o eventos...">
+      <section class="content-area" aria-label="Dashboard">
+        <div class="page">
+          <div class="page-header"><h1>Resumen general</h1></div>
+
+          <section class="stat-row" aria-label="Métricas clave">
+            <article class="stat-card"><span class="stat-icon">📋</span><div><strong>12</strong><span>Tareas pendientes</span></div></article>
+            <article class="stat-card"><span class="stat-icon">🗓</span><div><strong>5</strong><span>Entregas esta semana</span></div></article>
+            <article class="stat-card"><span class="stat-icon">⏱</span><div><strong>18h</strong><span>Estudio estimado</span></div></article>
+            <article class="stat-card"><span class="stat-icon">🚩</span><div><strong>3</strong><span>Prioridad alta</span></div></article>
+          </section>
+
+          <section class="dash-row dash-row--top">
+            <article class="card">
+              <div class="card-title"><h2>Próximas entregas</h2><a class="link" href="./tareas/index.html">Ver todas</a></div>
+              <ul class="deadline-list" id="proximas-entregas">
+                <li><span class="dot c-green"></span><div><strong>Tarea 2 - Estructuras de datos</strong><small>Algoritmos</small></div><span class="date-box">20 May<small>Mañana</small></span></li>
+                <li><span class="dot c-blue"></span><div><strong>Ensayo: Inteligencia Artificial</strong><small>IA Aplicada</small></div><span class="date-box">22 May<small>En 3 días</small></span></li>
+                <li><span class="dot c-purple"></span><div><strong>Laboratorio 4</strong><small>Bases de Datos</small></div><span class="date-box">25 May<small>En 6 días</small></span></li>
+                <li><span class="dot c-orange"></span><div><strong>Proyecto Final - Entrega 1</strong><small>Desarrollo Web</small></div><span class="date-box">28 May<small>En 9 días</small></span></li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <div class="card-title"><h2>Calendario semanal</h2><a class="link" href="./calendario/index.html">Ver calendario</a></div>
+              <div class="week-grid" id="calendario-semanal">
+                <span></span>
+                <div class="wk-day">Lun<b>20</b></div><div class="wk-day">Mar<b>21</b></div><div class="wk-day">Mié<b>22</b></div><div class="wk-day">Jue<b>23</b></div><div class="wk-day">Vie<b>24</b></div><div class="wk-day">Sáb<b>25</b></div><div class="wk-day">Dom<b>26</b></div>
+                <div class="wk-row" style="grid-row:2"><span>08:00</span></div>
+                <div class="wk-row" style="grid-row:3"><span>10:00</span></div>
+                <div class="wk-row" style="grid-row:4"><span>12:00</span></div>
+                <div class="wk-row" style="grid-row:5"><span>14:00</span></div>
+                <div class="wk-row" style="grid-row:6"><span>16:00</span></div>
+                <div class="wk-row" style="grid-row:7"><span>18:00</span></div>
+                <div class="wk-event tint-green" style="grid-column:2;grid-row:2">Algoritmos<small>Clase</small></div>
+                <div class="wk-event tint-blue" style="grid-column:4;grid-row:3">IA<small>Clase</small></div>
+                <div class="wk-event tint-purple" style="grid-column:6;grid-row:3">BD<small>Clase</small></div>
+                <div class="wk-event tint-orange" style="grid-column:3;grid-row:5">Web<small>Clase</small></div>
+                <div class="wk-event tint-green" style="grid-column:5;grid-row:6">Algoritmos<small>Lab</small></div>
+                <div class="wk-event tint-blue" style="grid-column:6;grid-row:7">IA<small>Tutoría</small></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-title"><h2>Materias</h2><a class="link" href="./materias/index.html">Ver todas</a></div>
+              <ul class="subject-list" id="materias-resumen">
+                <li><span class="dot c-green"></span>Algoritmos<small>ALG-101</small></li>
+                <li><span class="dot c-blue"></span>Inteligencia Artificial<small>IA-202</small></li>
+                <li><span class="dot c-purple"></span>Bases de Datos<small>BD-203</small></li>
+                <li><span class="dot c-orange"></span>Desarrollo Web<small>WEB-204</small></li>
+                <li><span class="dot c-pink"></span>Matemáticas Discretas<small>MAT-205</small></li>
+              </ul>
+            </article>
+          </section>
+
+          <section class="dash-row dash-row--bottom">
+            <article class="card">
+              <div class="card-title"><h2>Tareas por prioridad</h2></div>
+              <div class="priority-box">
+                <div class="donut" style="background:conic-gradient(var(--red) 0 25%,var(--orange) 25% 75%,var(--green) 75% 100%)"><span></span></div>
+                <ul class="legend legend--col">
+                  <li><span class="dot c-red"></span>Alta<b>3</b></li>
+                  <li><span class="dot c-orange"></span>Media<b>6</b></li>
+                  <li><span class="dot c-green"></span>Baja<b>3</b></li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-title"><h2>Tareas recientes</h2><a class="link" href="./tareas/index.html">Ver todas</a></div>
+              <ul class="recent-list" id="tareas-recientes">
+                <li><label><input type="checkbox" /> Leer capítulo 5 - Algoritmos</label><small>Hoy</small></li>
+                <li><label><input type="checkbox" checked /> Resumen artículo - IA</label><small>Ayer</small></li>
+                <li><label><input type="checkbox" /> Ejercicios BD - Normalización</label><small>18 May</small></li>
+                <li><label><input type="checkbox" /> Diseño de interfaz - Proyecto</label><small>17 May</small></li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <div class="card-title"><h2>Enfoque de estudio (Pomodoro)</h2></div>
+              <div class="focus-box">
+                <div class="focus-circle"><strong>25:00</strong><small>Enfócate</small><a class="secondary-button" href="./pomodoro/index.html">Iniciar</a></div>
+                <div class="focus-cycles"><strong>Ciclos de hoy</strong><b>2 / 8</b>
+                  <div class="cycle-dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+              </div>
+            </article>
+          </section>
+        </div>
+      </section>
+    </main>
+    <script src="./shared/shell.js"></script>
+  </body>
+</html>

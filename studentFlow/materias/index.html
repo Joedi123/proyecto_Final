@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudentFlow | Materias</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar" aria-label="Barra lateral">
+        <div class="brand-card">
+          <div class="brand-mark" aria-hidden="true">SF</div>
+          <div class="brand-copy">
+            <strong>StudentFlow</strong>
+            <span>Gestor de vida academica</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Navegacion principal">
+          <a href="../index.html" class="nav-item"><span class="nav-icon" aria-hidden="true">⌂</span><span>Dashboard</span></a>
+          <a href="./index.html" class="nav-item is-active" aria-current="page"><span class="nav-icon" aria-hidden="true">📖</span><span>Materias</span></a>
+          <a href="../tareas/index.html" class="nav-item"><span class="nav-icon" aria-hidden="true">🗒</span><span>Tareas</span></a>
+          <a href="../calendario/index.html" class="nav-item"><span class="nav-icon" aria-hidden="true">🗓</span><span>Calendario</span></a>
+          <a href="../pronostico/index.html" class="nav-item"><span class="nav-icon" aria-hidden="true">⛅</span><span>Pronostico</span></a>
+          <a href="../pomodoro/index.html" class="nav-item"><span class="nav-icon" aria-hidden="true">⏱</span><span>Pomodoro</span></a>
+          <a href="../estadisticas/index.html" class="nav-item"><span class="nav-icon" aria-hidden="true">📊</span><span>Estadisticas</span></a>
+          <a href="../ajustes/index.html" class="nav-item"><span class="nav-icon" aria-hidden="true">⚙</span><span>Ajustes</span></a>
+        </nav>
+
+        <aside class="sidebar-note" aria-label="Nota de color">
+          <strong>Cada materia tendra un color</strong>
+          <p>Ese color identificara tareas, bloques de estudio y eventos dentro de StudentFlow.</p>
+        </aside>
+      </aside>
+
+      <section class="main-panel">
+        <header class="topbar" aria-label="Encabezado principal">
+          <div class="topbar-brand">
+            <div class="mini-mark" aria-hidden="true">SF</div>
+            <div>
+              <strong>StudentFlow</strong>
+              <span>Gestor de vida academica</span>
+            </div>
+          </div>
+
+          <button type="button" class="menu-button" aria-label="Abrir menu">☰</button>
+
+          <label class="global-search" for="global-search-input">
+            <span aria-hidden="true">⌕</span>
+            <input
+              id="global-search-input"
+              type="search"
+              placeholder="Buscar tareas, materias o eventos..."
+            />
+          </label>
+
+          <div class="topbar-actions">
+            <button type="button" class="notification-button" aria-label="Notificaciones">
+              <span aria-hidden="true">🔔</span>
+              <span class="notification-badge">3</span>
+            </button>
+            <div class="user-pill">
+              <span class="user-avatar" id="user-avatar">E</span>
+              <span class="user-name" id="user-name">Estudiante</span>
+            </div>
+          </div>
+        </header>
+
+        <section class="content-area" aria-label="Modulo de materias">
+          <div class="materias-page" id="materias-page">
+            <section class="materias-header" aria-label="Encabezado de materias">
+              <div>
+                <h1>Materias</h1>
+                <p>Organiza tus asignaturas y asignales un color.</p>
+              </div>
+
+              <button type="button" class="primary-button" id="toggle-form-button">
+                <span aria-hidden="true">＋</span>
+                Nueva materia
+              </button>
+            </section>
+
+            <section class="materia-form-card is-hidden" id="materia-form-card" aria-label="Formulario de materia">
+              <div class="card-title-row">
+                <h2 id="form-title">Nueva materia</h2>
+                <span class="pill-tag" id="form-mode-tag">Modo crear</span>
+              </div>
+
+              <form id="materia-form" novalidate>
+                <input type="hidden" id="materia-id" />
+
+                <div class="form-grid">
+                  <label class="field" for="materia-nombre">
+                    <span>Nombre de la materia</span>
+                    <input id="materia-nombre" name="nombre" type="text" placeholder="Ej: Algoritmos" required />
+                    <small class="field-error" data-error-for="nombre"></small>
+                  </label>
+
+                  <label class="field" for="materia-codigo">
+                    <span>Codigo</span>
+                    <input id="materia-codigo" name="codigo" type="text" placeholder="Ej: ALG-101" required />
+                    <small class="field-error" data-error-for="codigo"></small>
+                  </label>
+
+                  <label class="field field-color" for="materia-color">
+                    <span>Color identificador</span>
+                    <div class="color-field">
+                      <input id="materia-color" name="color" type="color" value="#7C3AED" />
+                      <input id="materia-color-text" type="text" value="#7C3AED" maxlength="7" />
+                    </div>
+                    <small class="field-error" data-error-for="color"></small>
+                  </label>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="primary-button">Guardar</button>
+                  <button type="button" class="secondary-button" id="cancel-form-button">Cancelar</button>
+                </div>
+              </form>
+            </section>
+
+            <section class="materias-list-card" aria-label="Listado de materias">
+              <div class="card-title-row card-title-row--spaced">
+                <h2>Listado de materias</h2>
+                <label class="list-search" for="materias-search">
+                  <span aria-hidden="true">⌕</span>
+                  <input id="materias-search" type="search" placeholder="Buscar materia..." />
+                </label>
+              </div>
+
+              <div class="list-header" aria-hidden="true">
+                <span>Materia</span>
+                <span>Codigo</span>
+                <span>Color</span>
+                <span>Acciones</span>
+              </div>
+
+              <div class="materias-list" id="materias-list"></div>
+              <div class="empty-state is-hidden" id="materias-empty-state">
+                <strong>No hay materias para mostrar.</strong>
+                <p>Crea una materia nueva o ajusta tu busqueda.</p>
+              </div>
+            </section>
+
+            <section class="info-note" aria-label="Nota contextual">
+              <strong>Importante:</strong>
+              <span>
+                El color seleccionado se usara en todo el sistema para identificar tareas, bloques de estudio y
+                eventos relacionados con esta materia.
+              </span>
+            </section>
+
+            <section class="mvp-footer" aria-label="Alcance MVP de materias">
+              <strong>Funcionalidades incluidas en el MVP</strong>
+              <ul class="mvp-list">
+                <li>Crear materia</li>
+                <li>Editar materia</li>
+                <li>Eliminar materia</li>
+                <li>Asignar color identificador</li>
+              </ul>
+            </section>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <template id="materia-item-template">
+      <article class="materia-item">
+        <div class="materia-main">
+          <span class="materia-swatch" aria-hidden="true"></span>
+          <div class="materia-copy">
+            <strong class="materia-title"></strong>
+          </div>
+        </div>
+        <span class="materia-code"></span>
+        <span class="materia-color-dot" aria-label="Color de materia"></span>
+        <div class="materia-actions">
+          <button type="button" class="icon-button icon-button--edit" data-action="edit" aria-label="Editar materia">
+            ✎
+          </button>
+          <button
+            type="button"
+            class="icon-button icon-button--delete"
+            data-action="delete"
+            aria-label="Eliminar materia"
+          >
+            🗑
+          </button>
+        </div>
+      </article>
+    </template>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "usuarioId": 1,
+    "materiaId": 1,
+    "tareaId": 1,
+    "minutosEnfoque": 25,
+    "minutosDescanso": 5,
+    "ciclosCompletados": 1,
+    "fechaInicio": "2026-08-18 17:00:00",
+    "fechaFin": "2026-08-18 17:30:00",
+    "origen": "temporizador"
+  },
+  {
+    "id": 2,
+    "usuarioId": 1,
+    "materiaId": 4,
+    "tareaId": 4,
+    "minutosEnfoque": 50,
+    "minutosDescanso": 10,
+    "ciclosCompletados": 2,
+    "fechaInicio": "2026-08-18 19:00:00",
+    "fechaFin": "2026-08-18 20:00:00",
+    "origen": "temporizador"
+  },
+  {
+    "id": 3,
+    "usuarioId": 1,
+    "materiaId": 2,
+    "tareaId": 2,
+    "minutosEnfoque": 25,
+    "minutosDescanso": 5,
+    "ciclosCompletados": 1,
+    "fechaInicio": "2026-08-19 07:00:00",
+    "fechaFin": "2026-08-19 07:30:00",
+    "origen": "manual"
+  }
+]

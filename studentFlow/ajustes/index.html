@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudentFlow | Ajustes</title>
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-active="ajustes" data-tip="Configura tus preferencias de estudio y organiza StudentFlow a tu manera." data-tip-title="⚙ Personaliza tu experiencia">
+      <section class="content-area" aria-label="Ajustes">
+        <div class="page">
+          <div class="page-header"><div><h1>Ajustes</h1><p>Personaliza StudentFlow según tus preferencias.</p></div></div>
+
+          <div class="tabs set-tabs" role="tablist">
+            <button type="button" class="tab is-active" role="tab">⚙ General</button>
+            <button type="button" class="tab" role="tab">🔔 Notificaciones</button>
+            <button type="button" class="tab" role="tab">⏱ Preferencias de estudio</button>
+            <button type="button" class="tab" role="tab">🎨 Materias y colores</button>
+            <button type="button" class="tab" role="tab">☁ Respaldo y datos</button>
+            <button type="button" class="tab" role="tab">ⓘ Acerca de</button>
+          </div>
+
+          <div class="set-grid">
+            <section class="card" aria-label="Perfil">
+              <div class="card-title"><span class="card-icon">👤</span><h2>Perfil</h2></div>
+              <form class="set-form" id="perfil-form" novalidate>
+                <label class="field"><span>Nombre</span><input id="perfil-nombre" type="text" value="Estudiante" /></label>
+                <label class="field"><span>Correo electrónico</span><input id="perfil-correo" type="email" value="estudiante@universidad.edu" /></label>
+                <label class="field"><span>Zona horaria</span><select id="perfil-zona"><option>(GMT-05:00) Bogotá</option><option>(GMT-06:00) Ciudad de México</option><option>(GMT+01:00) Madrid</option></select></label>
+                <label class="field"><span>Idioma</span><select id="perfil-idioma"><option>Español</option><option>English</option></select></label>
+                <button type="submit" class="primary-button primary-button--full">Guardar cambios</button>
+              </form>
+            </section>
+
+            <section class="card" aria-label="Apariencia">
+              <div class="card-title"><span class="card-icon ic-teal">🖌</span><h2>Apariencia</h2></div>
+              <p class="set-label">Tema</p>
+              <div class="theme-options" id="tema-opciones">
+                <button type="button" class="theme is-active"><span>☀️</span>Claro<i>✓</i></button>
+                <button type="button" class="theme"><span>🌙</span>Oscuro</button>
+                <button type="button" class="theme"><span>🖥</span>Sistema</button>
+              </div>
+              <p class="set-label">Color principal</p>
+              <div class="swatches" id="color-principal">
+                <button type="button" class="swatch is-active" style="background:#6d3fd1" aria-label="Morado">✓</button>
+                <button type="button" class="swatch" style="background:#2563eb" aria-label="Azul"></button>
+                <button type="button" class="swatch" style="background:#14b8a6" aria-label="Turquesa"></button>
+                <button type="button" class="swatch" style="background:#22c55e" aria-label="Verde"></button>
+                <button type="button" class="swatch" style="background:#f59e0b" aria-label="Naranja"></button>
+                <button type="button" class="swatch" style="background:#ec4899" aria-label="Rosa"></button>
+              </div>
+              <p class="set-label">Tamaño de fuente</p>
+              <div class="font-sizes" id="tamano-fuente"><button type="button">Pequeño</button><button type="button" class="is-active">Mediano</button><button type="button">Grande</button></div>
+            </section>
+
+            <section class="card" aria-label="Notificaciones generales">
+              <div class="card-title"><span class="card-icon ic-green">🔔</span><h2>Notificaciones generales</h2></div>
+              <ul class="toggles" id="notificaciones-lista">
+                <li>Recordatorios de tareas <label class="switch"><input type="checkbox" checked /><span></span></label></li>
+                <li>Tareas urgentes <label class="switch"><input type="checkbox" checked /><span></span></label></li>
+                <li>Recordatorio de Pomodoro <label class="switch"><input type="checkbox" checked /><span></span></label></li>
+                <li>Resumen diario <label class="switch"><input type="checkbox" /><span></span></label></li>
+                <li>Novedades y consejos <label class="switch"><input type="checkbox" checked /><span></span></label></li>
+              </ul>
+              <div class="daily-time"><strong>Horario de resumen diario</strong>
+                <label class="field"><select id="resumen-hora"><option>🕒 07:00 a. m.</option><option>🕒 08:00 a. m.</option><option>🕒 06:00 p. m.</option></select></label></div>
+            </section>
+
+            <section class="card" aria-label="Preferencias de estudio">
+              <div class="card-title"><span class="card-icon ic-orange">🕒</span><h2>Preferencias de estudio</h2></div>
+              <div class="set-form">
+                <label class="field"><span>Meta diaria de estudio</span><select><option>2 horas</option><option>3 horas</option><option>4 horas</option></select></label>
+                <label class="field"><span>Duración por defecto de Pomodoro</span><select><option>25 minutos</option><option>30 minutos</option><option>50 minutos</option></select></label>
+                <label class="field"><span>Descanso corto por defecto</span><select><option>5 minutos</option><option>10 minutos</option></select></label>
+                <label class="field"><span>Descanso largo por defecto</span><select><option>15 minutos</option><option>20 minutos</option><option>30 minutos</option></select></label>
+              </div>
+            </section>
+
+            <section class="card" aria-label="Materias y colores">
+              <div class="card-title"><span class="card-icon ic-pink">🎨</span><h2>Materias y colores</h2></div>
+              <p class="muted set-sub">Colores asignados a tus materias</p>
+              <ul class="subj-colors" id="materias-colores">
+                <li><i class="dot c-purple"></i>Programación Web<span class="sw" style="background:#6d3fd1"></span><button type="button" class="icon-button">⌄</button></li>
+                <li><i class="dot c-blue"></i>Bases de Datos<span class="sw" style="background:#2563eb"></span><button type="button" class="icon-button">⌄</button></li>
+                <li><i class="dot" style="background:#14b8a6"></i>Diseño Web<span class="sw" style="background:#14b8a6"></span><button type="button" class="icon-button">⌄</button></li>
+                <li><i class="dot c-green"></i>Inteligencia Artificial<span class="sw" style="background:#22c55e"></span><button type="button" class="icon-button">⌄</button></li>
+                <li><i class="dot c-orange"></i>Matemáticas Discretas<span class="sw" style="background:#f59e0b"></span><button type="button" class="icon-button">⌄</button></li>
+              </ul>
+              <a class="link manage-link" href="../materias/index.html">Gestionar materias ›</a>
+            </section>
+
+            <section class="card" aria-label="Respaldo y datos">
+              <div class="card-title"><span class="card-icon ic-blue">☁</span><h2>Respaldo y datos</h2></div>
+              <p class="muted set-sub">Exportar e importar tu información</p>
+              <div class="backup-actions">
+                <button type="button" class="secondary-button btn-outline" id="btn-exportar">⇩ Exportar datos (JSON)</button>
+                <button type="button" class="secondary-button btn-outline" id="btn-importar">⇧ Importar datos (JSON)</button>
+              </div>
+              <div class="reset-box"><strong>Restablecer datos</strong>
+                <p class="muted">Esta acción eliminará todas tus materias, tareas, sesiones y configuraciones.</p>
+                <button type="button" class="secondary-button danger-button" id="btn-restablecer">🗑 Restablecer todo</button></div>
+            </section>
+          </div>
+          <p class="note-foot">ⓘ Todos los cambios se guardan automáticamente en tu navegador.</p>
+        </div>
+      </section>
+    </main>
+    <script src="../shared/shell.js"></script>
+  </body>
+</html>

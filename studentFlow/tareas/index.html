@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudentFlow | Tareas</title>
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" data-active="tareas" data-search="Buscar tareas..." data-tip="Organiza tus tareas, asigna prioridad y cumple a tiempo tus entregas." data-tip-title="💡 Tip">
+      <section class="content-area" aria-label="Módulo de tareas">
+        <div class="page">
+          <section class="card card--accent" aria-label="Formulario de tarea">
+            <div class="card-title"><span class="card-icon">📋</span><h2 id="form-title">Nueva tarea</h2><span class="chip chip--purple is-hidden" id="form-mode-tag">Modo edición</span></div>
+            <form id="tarea-form" novalidate>
+                <input type="hidden" id="tarea-id" />
+              <div class="task-form-grid">
+                <label class="field"><span>Título de la tarea *</span><input id="tarea-titulo" name="titulo" type="text" placeholder="Ej: Ensayo sobre IA" /><small class="field-error" data-error-for="titulo"></small></label>
+                <label class="field"><span>Materia *</span>
+                  <select id="tarea-materia" name="materia"><option value="">Selecciona materia</option></select>
+                  <small class="field-error" data-error-for="materia"></small></label>
+                <label class="field"><span>Fecha de entrega *</span><input id="tarea-fecha" name="fecha" type="date" /><small class="field-error" data-error-for="fecha"></small></label>
+                <label class="field"><span>Prioridad</span><select id="tarea-prioridad" name="prioridad"><option value="alta">🔴 Alta</option><option value="media">🟡 Media</option><option value="baja">🟢 Baja</option></select></label>
+                <label class="field field--suffix"><span>Carga estimada</span><input id="tarea-carga" name="carga" type="number" min="0" step="0.5" placeholder="Ej: 2" /><em>horas</em></label>
+                <label class="field"><span>Estado</span><select id="tarea-estado" name="estado"><option value="pendiente">Pendiente</option><option value="en_progreso">En progreso</option><option value="entregada">Completada</option></select></label>
+              </div>
+              <div class="form-actions">
+                <button type="button" class="secondary-button" id="btn-limpiar">Limpiar</button>
+                <button type="submit" class="primary-button" id="btn-guardar">Agregar tarea</button>
+              </div>
+            </form>
+          </section>
+
+          <div class="task-columns">
+            <section class="card" aria-label="Tareas pendientes">
+              <div class="card-title"><span class="card-icon">☰</span><h2>Tareas pendientes</h2><span class="count" id="pendientes-count">0</span>
+                <button type="button" class="secondary-button filter-button" id="btn-filtrar" aria-expanded="false">⛉ Filtrar</button></div>
+              <div class="filter-panel is-hidden" id="filter-panel">
+                <label class="field"><span>Materia</span><select id="filtro-materia"><option value="">Todas</option></select></label>
+                <label class="field"><span>Prioridad</span><select id="filtro-prioridad"><option value="">Todas</option><option value="alta">Alta</option><option value="media">Media</option><option value="baja">Baja</option></select></label>
+                <label class="field"><span>Estado</span><select id="filtro-estado"><option value="">Todos</option><option value="pendiente">Pendiente</option><option value="en_progreso">En progreso</option></select></label>
+                <button type="button" class="secondary-button" id="btn-limpiar-filtros">Quitar filtros</button>
+              </div>
+              <div class="task-head"><span></span><span>Tarea</span><span>Materia</span><span>Fecha</span><span>Prioridad</span><span>Acciones</span></div>
+              <div class="task-list" id="tareas-list"></div>
+              <div class="empty-state is-hidden" id="tareas-empty"><strong>No hay tareas pendientes.</strong><p>Agrega una tarea nueva o quita los filtros.</p></div>
+            </section>
+
+            <section class="card" aria-label="Próximas entregas">
+              <div class="card-title"><span class="card-icon">🗓</span><h2>Próximas entregas</h2><span class="count" id="entregas-count">0</span></div>
+              <div class="due-head"><span></span><span>Tarea</span><span>Materia</span><span>Entrega</span><span>Días</span></div>
+              <div class="due-list" id="entregas-list"></div>
+              <div class="empty-state is-hidden" id="entregas-empty"><strong>Sin entregas próximas.</strong></div>
+              <a class="link all-link" href="#">Ver todas las entregas ›</a>
+            </section>
+          </div>
+
+          <section class="legend-row" aria-label="Leyendas">
+            <div class="legend-box"><strong>Leyenda de prioridades</strong>
+              <p><span class="dot c-red"></span><b>Alta:</b> requiere atención inmediata</p>
+              <p><span class="dot c-orange"></span><b>Media:</b> atención próxima</p>
+              <p><span class="dot c-green"></span><b>Baja:</b> puede esperar</p></div>
+            <div class="legend-box legend-box--states"><strong>ⓘ Estados posibles:</strong>
+              <div class="legend"><span><i class="dot c-gray"></i>Pendiente</span><span><i class="dot c-blue"></i>En progreso</span><span><i class="dot c-green"></i>Completada</span></div></div>
+            <div class="legend-box legend-box--blue"><strong>🕒 Carga estimada:</strong><p>Tiempo aproximado necesario para completar la tarea.</p></div>
+          </section>
+        </div>
+      </section>
+    </main>
+    <script src="../shared/shell.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,68 @@
+{
+  "semana": {
+    "inicio": "2026-08-19",
+    "fin": "2026-08-26"
+  },
+  "dias": [
+    {
+      "fecha": "2026-08-20",
+      "etiqueta": "Mie 20",
+      "items": [
+        {
+          "tipo": "evento",
+          "titulo": "Clase de Algoritmos",
+          "horaInicio": "08:00:00",
+          "horaFin": "10:00:00",
+          "materiaId": 1
+        },
+        {
+          "tipo": "bloque_estudio",
+          "titulo": "Bloque diseno dashboard",
+          "horaInicio": "15:00:00",
+          "horaFin": "17:00:00",
+          "materiaId": 4
+        }
+      ]
+    },
+    {
+      "fecha": "2026-08-21",
+      "etiqueta": "Jue 21",
+      "items": [
+        {
+          "tipo": "evento",
+          "titulo": "Asesoria de Desarrollo Web",
+          "horaInicio": "14:00:00",
+          "horaFin": "15:00:00",
+          "materiaId": 4
+        },
+        {
+          "tipo": "bloque_estudio",
+          "titulo": "Repaso estructuras de datos",
+          "horaInicio": "16:00:00",
+          "horaFin": "18:00:00",
+          "materiaId": 1
+        }
+      ]
+    },
+    {
+      "fecha": "2026-08-22",
+      "etiqueta": "Vie 22",
+      "items": [
+        {
+          "tipo": "evento",
+          "titulo": "Clase de IA",
+          "horaInicio": "10:00:00",
+          "horaFin": "12:00:00",
+          "materiaId": 2
+        },
+        {
+          "tipo": "bloque_estudio",
+          "titulo": "Sesion de escritura del ensayo",
+          "horaInicio": "18:30:00",
+          "horaFin": "20:00:00",
+          "materiaId": 2
+        }
+      ]
+    }
+  ]
+}

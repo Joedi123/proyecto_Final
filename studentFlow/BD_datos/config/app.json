@@ -1,0 +1,8 @@
+{
+  "app": "StudentFlow",
+  "fase": 1,
+  "usaBackendReal": false,
+  "fuenteDatos": "JSON local",
+  "carpetaDatos": "D:\\Downloads\\camacho\\2026B\\web\\integrador\\desarrollo\\studentFlow\\BD_datos",
+  "seedOrigen": "D:\\Downloads\\camacho\\2026B\\web\\integrador\\desarrollo\\docs\\BD\\02_studentflow_seed_inicial.sql"
+}
